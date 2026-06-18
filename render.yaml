@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cloud-app-diana-barros
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: STUDENT_NAME
+        value: Diana Carolina Barros
+      - key: COURSE_NAME
+        value: Cloud Computing

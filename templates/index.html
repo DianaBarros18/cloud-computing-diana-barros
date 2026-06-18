@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing Deployment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+            margin: 0;
+            padding: 0;
+            color: #1f2937;
+        }
+        .container {
+            max-width: 850px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            text-align: center;
+        }
+        h1 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #111827;
+            font-weight: normal;
+        }
+        .badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 8px 16px;
+            border-radius: 999px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        .card {
+            margin-top: 25px;
+            text-align: left;
+            background: #f9fafb;
+            padding: 22px;
+            border-radius: 12px;
+            border-left: 5px solid #2563eb;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Web Application Deployed in the Cloud</h1>
+        <h2>{{ student_name }}</h2>
+        <div class="badge">{{ course_name }}</div>
+
+        <div class="card">
+            <h3>Technical Deliverable</h3>
+            <p>
+                This is a basic web application running on a cloud server.
+                The application was prepared to be deployed on Render and accessed through a public URL.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Security Recommendation</h3>
+            <p>
+                Passwords, secret keys, tokens, and root credentials must not be exposed in public repositories.
+                Sensitive information should be configured as environment variables.
+            </p>
+        </div>
+
+        <footer>
+            Cloud Installation and Deployment Guide - Cloud Computing
+        </footer>
+    </div>
+</body>
+</html>
